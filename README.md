@@ -84,7 +84,7 @@ The system automatically generates SQL, executes it, and returns the answer.
 
 ## 🗼 System Architecture
 
-![Architecture Diagram](./architecture.png)
+![Architecture Diagram](./Architecture.png)
 The system consists of the following core components:
 
 1. **Raw Data Input** – Data ingestion from sources such as Excel or CSV files.
